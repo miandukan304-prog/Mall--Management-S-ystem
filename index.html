@@ -3,27 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nimra Mazhar | Portfolio</title>
+<title>Nimra Mazhar | Professional Portfolio</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#f4f6fb;color:#222;line-height:1.6}
-header{background:#172554;color:white;text-align:center;padding:55px 20px}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f4f6fb;color:#263247;line-height:1.8}
+header{background:linear-gradient(135deg,#172554,#5276b8);color:white;text-align:center;padding:55px 20px}
+.profile{width:140px;height:140px;border-radius:50%;object-fit:cover;border:5px solid white;margin-bottom:15px}
 header h1{font-size:38px}
-header p{font-size:18px;margin-top:10px}
-nav{background:#1e3a8a;padding:15px;text-align:center}
+header p{font-size:17px}
+nav{background:#1e3a8a;padding:16px;text-align:center;position:sticky;top:0;z-index:10}
 nav a{color:white;text-decoration:none;margin:0 12px;font-weight:bold}
-section{max-width:900px;margin:25px auto;padding:30px;background:white;border-radius:12px;box-shadow:0 3px 12px #ddd}
-h2{color:#1e3a8a;margin-bottom:15px}
-.project{background:#eef2ff;padding:20px;border-radius:10px}
-.skills span{display:inline-block;background:#dbeafe;color:#1e3a8a;padding:9px 15px;margin:5px;border-radius:20px}
-footer{background:#172554;color:white;text-align:center;padding:25px}
+nav a:hover{color:#bfdbfe}
+section{max-width:950px;margin:28px auto;padding:32px;background:white;border-radius:14px;box-shadow:0 4px 15px #dce2ee}
+h2{color:#1e3a8a;margin-bottom:8px;font-size:27px}
+.summary{color:#64748b;font-style:italic;margin-bottom:20px}
+.skills span{display:inline-block;background:#dbeafe;color:#1e3a8a;padding:9px 16px;margin:6px;border-radius:22px;font-weight:bold}
+.project{background:#eef2ff;padding:22px;border-radius:12px;border-left:5px solid #4169a8}
+.btn{display:inline-block;background:#1e40af;color:white;padding:11px 22px;margin-top:15px;border-radius:7px;text-decoration:none;font-weight:bold}
+.btn:hover{background:#172554}
+footer{background:#172554;color:white;text-align:center;padding:25px;margin-top:30px}
+@media(max-width:600px){header h1{font-size:29px}nav a{display:inline-block;margin:6px}section{margin:18px;padding:22px}}
 </style>
 </head>
 <body>
-<header>
+
+<header id="home">
+<img src="profile.jpg" alt="Nimra Mazhar" class="profile">
 <h1>Nimra Mazhar</h1>
-<p>BS Mathematics Student | Web Developer</p>
-<p>Welcome to My Personal Portfolio</p>
+<p>BS Mathematics Student | Aspiring Web Developer</p>
+<p>Welcome to My Professional Portfolio</p>
 </header>
 
 <nav>
@@ -35,24 +43,30 @@ footer{background:#172554;color:white;text-align:center;padding:25px}
 <a href="#contact">Contact</a>
 </nav>
 
-<section id="home">
+<section>
 <h2>Home</h2>
-<p>Hello! I am Nimra Mazhar. Welcome to my personal portfolio website. I am a BS Mathematics student interested in technology and web development.</p>
+<p class="summary">Welcome to my professional portfolio.</p>
+<p>Hello! I am Nimra Mazhar, a BS Mathematics student interested in technology, programming and web development. I am passionate about learning new skills, solving problems and creating useful digital projects.</p>
 </section>
 
 <section id="about">
 <h2>About Me</h2>
-<p>I am a passionate student of Mathematics at Bahauddin Zakariya University, Multan. I enjoy learning programming, database management and creating useful software projects.</p>
+<p class="summary">A motivated student with an interest in mathematics, technology and continuous learning.</p>
+<p>I am a dedicated BS Mathematics student at Bahauddin Zakariya University, Multan. I have a strong interest in logical thinking, analytical problem-solving, programming and database management. I enjoy exploring new technologies and applying my knowledge through practical projects.</p>
 </section>
 
 <section id="education">
 <h2>Education</h2>
-<p><b>Degree:</b> BS Mathematics</p>
+<p class="summary">Building a strong academic foundation through mathematics and analytical learning.</p>
+<h3>Bachelor of Science in Mathematics</h3>
 <p><b>University:</b> Bahauddin Zakariya University, Multan</p>
+<p><b>Department:</b> CASPAM</p>
+<p><b>Semester:</b> 5th Semester</p>
 </section>
 
 <section id="skills">
 <h2>My Skills</h2>
+<p class="summary">Developing technical, analytical and problem-solving abilities through continuous learning.</p>
 <div class="skills">
 <span>HTML</span>
 <span>CSS</span>
@@ -60,26 +74,33 @@ footer{background:#172554;color:white;text-align:center;padding:25px}
 <span>MySQL (Learning)</span>
 <span>Database Management</span>
 <span>Web Development</span>
+<span>Problem Solving</span>
+<span>Mathematics</span>
 </div>
 </section>
 
 <section id="projects">
 <h2>My Projects</h2>
+<p class="summary">Applying academic and technical knowledge to practical projects.</p>
 <div class="project">
 <h3>Mall Management System</h3>
-<p>A web-based project designed to manage mall information, shops, services and management activities in an organized way.</p>
-<p><b>Technology:</b> HTML, CSS, GitHub Pages</p>
+<p>A web-based project designed to organize mall operations, manage shop information, support administrative activities and improve information management.</p>
+<p><b>Technologies:</b> HTML, CSS, GitHub Pages</p>
+<a class="btn" href="https://miandukan304-prog.github.io/Mall--Management-S-ystem/">View Mall Management System</a>
 </div>
 </section>
 
 <section id="contact">
 <h2>Contact Me</h2>
-<p>Name: Nimra Mazhar</p>
-<p>Email: Add your email address here</p>
+<p class="summary">Open to academic collaboration, project discussions and professional communication.</p>
+<p><b>Name:</b> Nimra Mazhar</p>
+<p><b>Email:</b> Add your email address here</p>
 </section>
 
 <footer>
-<p>© 2026 Nimra Mazhar | Personal Portfolio</p>
+<p>© 2026 Nimra Mazhar | Professional Portfolio</p>
+<p>Learning | Creating | Growing</p>
 </footer>
+
 </body>
 </html>
